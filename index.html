@@ -26,6 +26,7 @@
 <li><span class="when">2003</span><b>World’s first photonic CNOT gate</b><span>Jeremy O’Brien and the team, UQ</span><span class="out">the co-founders’ expertise scaled in the UK and led to the founding of PsiQuantum in the US</span></li>
 <li class="win"><span class="when">1978</span><b>Multi-channel cochlear implant</b><span>Graeme Clark, UniMelb</span><span class="out">the BIG exception: Cochlear Ltd</span></li>
 </ul></div>
+<p class="tally">These are six inventions that were made in Australia. Only one of them is still here.</p>
 <p class="moral">The moral of the story: If you have a big idea (particularly in hardware and it needs serious $$$), just leave Australia. You can’t scale here.</p>
 <div class="lead first">
 <p>I don’t know about you, but that hurts me. The main reason I am doing my PhD is to build something the world needs – gaining a solid physics background and doing some hands-on tinkering to understand what’s worth building is my way of becoming capable of that. Earlier this year, I joined Blackbird Foundry’s Fellowship. After spending quite a few hours these past six months understanding how big ideas actually get executed, I comprehended how much more there is to building a company than being able to make a product. Deep dives into Blackbird’s portfolio companies taught me that the team is the most important factor. But timing is a close second. Why am I telling you this?</p>
@@ -41,8 +42,8 @@
 <h2><span>Part 1:</span> The prequel</h2>
 <section class="story v"><div class="side"><h3>The silent sovereign of the modern world</h3></div><div class="txt">
 <p>Do you know what this is?</p>
-<div class="pair">
-<figure><img src="images/image.png" alt="Photo of the first transistor: a clear plastic triangle edged with gold foil, its point pressed onto a slab of germanium on a metal base, held down by a bent paper-clip spring, with thin wires attached" loading="lazy"></figure>
+<div class="pair fit">
+<figure class="credited"><img src="images/image.png" alt="Photo of the first transistor: a clear plastic triangle edged with gold foil, its point pressed onto a slab of germanium on a metal base, held down by a bent paper-clip spring, with thin wires attached" loading="lazy"><figcaption class="credit">The first transistor, 1947. Photo © Alcatel-Lucent USA Inc., via the <a href="https://www.computerhistory.org/revolution/digital-logic/12/273/1355">Computer History Museum</a>. Recoloured.</figcaption></figure>
 <p>A plastic triangle, a tiny bit of gold foil, a slab of germanium, and a paper clip. This, ladies and gentlemen, is the first transistor, the ‘most important invention of the 20th century’. That germanium there is a semiconducting material – we can make it conduct or block electricity, or in other words turn it “on” and “off” like a switch at our will. The two states are used as the 0s and 1s of the binary code that is the backbone of virtually every piece of digital technology we own. Of course, they look nothing like the photo anymore. Instead, germanium and the squad (silicon, gallium arsenide, indium phosphide etc.) are carved into mind-blowingly intricate chips with billions of tiny switches. Nowadays, we just call these chips semiconductors and they gave the name to a whole industry. The semiconductor industry.</p>
 </div>
 <p>Understanding that the world would look completely different without this technology is easy. My 95-year-old nan knows that. What I didn’t fully understand until I started reading Chip War by Chris Miller is that the semiconductor really is the silent sovereign of the modern world. Jerry Sanders, then the CEO of AMD, called semiconductors “the crude oil of the 1980s”, arguing that whoever controlled them would control the electronics industry. He had a good reason to say that. Japan rebuilt its economy post war making chips – first with the help of the US and then surpassing its teacher to deliver the highest quality chips in the world. By the late 1980s, the Pentagon was warning that American weapons depended on Japanese chips. The power of this technology has spread beyond the electronics industry. American chip factories also tied Taiwan, South Korea, Singapore and Malaysia to the US, turning supply chains into dependencies that would matter decades later. And all of this happened when the transistors on a chip were counted in thousands. Today we speak in billions, and the stakes have grown accordingly.</p>
@@ -136,21 +137,99 @@
 <section class="story v"><div class="side"><h3>The translator</h3></div><div class="txt">
 <p>While light is in fact an electromagnetic field, it doesn’t talk to electricity directly. If we want those conversations to happen, we need to translate for them. There’s a lot of translating needed in CPO. And matter is the translator.</p>
 <p>Modulators are made of materials whose optical properties change when a voltage is applied. That’s how we write electrical signals onto light. To do the reverse, we use photodetectors. Those absorb photons and spit out electrons. A big chunk of the energy goes into these conversations in all sorts of optical interconnects. So the better the translators, the cheaper the computation.</p>
-<p>If we’re talking about scaling a technology, it’s only fitting to ask: what makes a good translator? Knowing I didn’t want my research to stay in the lab, I came up with this <em>I’m looking for</em>:</p>
+<p>If we’re talking about scaling a technology, it’s only fitting to ask: what makes a good translator? Knowing I didn’t want my research to stay in the lab, I swiped right on this:</p>
 <div class="prof">
-<div class="face"><svg class="por" viewBox="120 0 380 270" preserveAspectRatio="xMidYMax meet" aria-hidden="true"><path d="M424 150 H452 V122 H480 V150 H508 V122 H536 V150 H564 V122 H592 V150 H620"></path><path d="M0 150 q14 -44 28 0 q14 44 28 0 q14 -44 28 0 q14 44 28 0 q14 -44 28 0 q14 44 28 0 q14 -44 28 0"></path><g stroke-dasharray="5 6"><circle cx="310" cy="104" r="50"></circle><path d="M212 270 C212 202 250 176 310 176 C370 176 408 202 408 270"></path></g></svg><p>A good translator</p></div>
-<div class="traits">
-<details class="trait" name="traits"><summary><h4>Doesn’t get too excited</h4></summary>
-<p>My experience with superconductors has taught me how important it is for technology to work at room temperature. I mean on top of being expensive, how impractical is it to wait for hours for a cryogenic setup to cool down to a few kelvin just to do a measurement that has a slight possibility of working?! And it only gets worse when you’ve got tens of samples to test as you try to optimise fabrication conditions to scale a method. So I’d much prefer to work at room temperature.</p></details>
-<details class="trait" name="traits"><summary><h4>Materially available</h4></summary>
-<p>There are methods to make the fanciest of materials using special elements. For example, the synthesis of molecular magnets that sparked my interest in quantum is complex and often includes rare-earth elements. Incredible for exploration in research, but inconvenient for products.</p></details>
-<details class="trait" name="traits"><summary><h4>Clear boundaries and stable</h4></summary>
-<p>When materials don’t react with everything they’re exposed to, like air or water, it’s much easier to work with them. Especially when you have to keep clean interfaces like in computing hardware. As a chemist by education, I know it’s much easier to start with an inert material and find the one thing that reacts with it than to protect a reactive material from oxygen, water and alcohols at every step.</p></details>
-<details class="trait" name="traits"><summary><h4>Social butterfly</h4></summary>
-<p>I think we’ve established by now that the processes to make advanced chips take decades to develop and there are very few companies that can afford the equipment to do so. We can’t expect the technology to change overnight. Therefore, we need to consider the ease of integration of frontier technologies with the existing ones. That’s really clear when we talk about CPO – using existing chip architecture, but putting optoelectronic components right next to them to transform electric signals into optical ones.</p></details>
-<details class="trait" name="traits"><summary><h4>Non-toxic</h4></summary>
-<p>This is more of a personal preference. Of course, even if the final material itself is not toxic, certain steps in the fabrication may still require toxic chemicals to be used.</p></details>
-</div>
+  <svg
+    class="por"
+    viewBox="0 0 460 410"
+    role="img"
+    aria-label="Drawing of Maud, split down the middle. One half is electricity, with a square signal across her chest. The other half is light, where the signal carries on as a smooth wave."
+  >
+    <rect class="i" width="230" height="410"></rect>
+    <rect class="t" x="230" width="230" height="410"></rect>
+    <g transform="translate(-46 -82) scale(1.2)">
+      <path class="p" d="M230 282 H206 V318 C146 322 104 350 98 410 H230 Z"></path>
+      <path class="i" d="M230 282 H254 V318 C314 322 356 350 362 410 H230 Z"></path>
+      <path class="p" d="M230 134 A80 80 0 0 0 230 294 Z"></path>
+      <path class="i" d="M230 134 A80 80 0 0 1 230 294 Z"></path>
+      <circle class="i" cx="200" cy="204" r="7"></circle>
+      <path class="li m" d="M196 246 Q213 263 230 263"></path>
+      <path class="lp m" d="M230 263 Q247 263 264 246"></path>
+      <path class="lp" d="M248 207 Q260 194 272 207"></path>
+      <path class="li m" d="M132 384 H146 V362 H160 V384 H174 V362 H188 V384 H202 V362 H216 V373 H230"></path>
+      <path
+        class="lp m"
+        d="M230 373 q7 -22 14 0 q7 22 14 0 q7 -22 14 0 q7 22 14 0 q7 -22 14 0 q7 22 14 0 q7 -22 14 0"
+      ></path>
+    </g>
+  </svg>
+  <div class="bit">
+    <p class="name">Maud Ulator</p>
+    <p class="where">
+      <svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true">
+        <path d="M3.5 11 L12 4 L20.5 11 M6 9.2 V20 H18 V9.2 M10 20 V14 H14 V20"></path></svg
+      ><span>Lives in Sydney, Australia</span>
+    </p>
+    <p class="where">
+      <svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true">
+        <path d="M12 21 C7 15.5 5 12.6 5 9.6 A7 7 0 0 1 19 9.6 C19 12.6 17 15.5 12 21 Z"></path>
+        <circle cx="12" cy="9.6" r="2.5"></circle></svg
+      ><span>1 km away</span>
+    </p>
+  </div>
+  <div class="about">
+  <div class="bit">
+    <h4>Bio</h4>
+    <p>I speak electricity and light. I’ll translate for you, boo.</p>
+  </div>
+  <div class="bit more">
+    <h4>More about Maud</h4>
+    <details class="trait" name="traits">
+      <summary><h5>Doesn’t get too excited</h5></summary>
+      <p>
+        My experience with superconductors has taught me how important it is for technology to work at room
+        temperature. I mean on top of being expensive, how impractical is it to wait for hours for a cryogenic setup
+        to cool down to a few kelvin just to do a measurement that has a slight possibility of working?! And it only
+        gets worse when you’ve got tens of samples to test as you try to optimise fabrication conditions to scale a
+        method. So I’d much prefer to work at room temperature.
+      </p>
+    </details>
+    <details class="trait" name="traits">
+      <summary><h5>Materially available</h5></summary>
+      <p>
+        There are methods to make the fanciest of materials using special elements. For example, the synthesis of
+        molecular magnets that sparked my interest in quantum is complex and often includes rare-earth elements.
+        Incredible for exploration in research, but inconvenient for products.
+      </p>
+    </details>
+    <details class="trait" name="traits">
+      <summary><h5>Clear boundaries and stable</h5></summary>
+      <p>
+        When materials don’t react with everything they’re exposed to, like air or water, it’s much easier to work
+        with them. Especially when you have to keep clean interfaces like in computing hardware. As a chemist by
+        education, I know it’s much easier to start with an inert material and find the one thing that reacts with
+        it than to protect a reactive material from oxygen, water and alcohols at every step.
+      </p>
+    </details>
+    <details class="trait" name="traits">
+      <summary><h5>Social butterfly</h5></summary>
+      <p>
+        I think we’ve established by now that the processes to make advanced chips take decades to develop and there
+        are very few companies that can afford the equipment to do so. We can’t expect the technology to change
+        overnight. Therefore, we need to consider the ease of integration of frontier technologies with the existing
+        ones. That’s really clear when we talk about CPO – using existing chip architecture, but putting
+        optoelectronic components right next to them to transform electric signals into optical ones.
+      </p>
+    </details>
+    <details class="trait" name="traits">
+      <summary><h5>Non-toxic</h5></summary>
+      <p>
+        This is more of a personal preference. Of course, even if the final material itself is not toxic, certain
+        steps in the fabrication may still require toxic chemicals to be used.
+      </p>
+    </details>
+  </div>
+  </div>
 </div>
 </div></section>
 <section class="story v" id="layers"><div class="side"><h3>Layers</h3></div><div class="txt">
