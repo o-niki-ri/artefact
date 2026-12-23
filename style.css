@@ -11,13 +11,13 @@ body {
   --rule: #adb5cb;
   --tint: #eee5cb;
   --panel-line: #7d8fbf;
-  --col: 680px;
+  --col: 620px;
+  --serif: "Newsreader", Georgia, serif;
+  --sans: "Alegreya Sans", "Helvetica Neue", Arial, sans-serif;
   background: var(--paper);
   color: var(--ink);
-  font:
-    400 20px/1.6 "STIX Two Text",
-    "Times New Roman",
-    serif;
+  font: 400 19px/1.55 var(--sans);
+  font-variant-numeric: lining-nums;
   padding: 0 clamp(18px, 5vw, 84px) 120px;
 }
 .sheet {
@@ -65,12 +65,31 @@ body {
   font-weight: 700;
   letter-spacing: -0.015em;
 }
+/* Newsreader: titles, masthead, pull quotes, panel dates, list numbers,
+   big first letters and the profile name. Bold, except the pull quotes,
+   dates and "Part" labels, which are regular italic. Optical size follows
+   the font size automatically. Everything else is Alegreya Sans. */
+.bl :is(h1, h2, h3, h4),
+.bl .plate,
+.bl .shout,
+.bl .moral,
+.bl blockquote,
+.panel b,
+.when,
+.steps li::before,
+.bl .bit .name {
+  font-family: var(--serif);
+  font-optical-sizing: auto;
+}
+.bl blockquote footer {
+  font-family: var(--sans);
+}
 .folio {
   display: flex;
   justify-content: space-between;
   gap: 20px;
   padding-top: 28px;
-  font-size: 16px;
+  font-size: 15.5px;
 }
 .bl .plate {
   margin: 0;
@@ -79,6 +98,7 @@ body {
   font-size: clamp(84px, 17vw, 248px);
   line-height: 0.95;
   letter-spacing: -0.045em;
+  padding-top: 0.12em;
   padding-bottom: 0.14em;
 }
 .mast nav {
@@ -89,7 +109,7 @@ body {
   border-top: 3px solid var(--ink);
   border-bottom: 1px solid var(--ink);
   padding: 7px 0;
-  font-size: 17px;
+  font-size: 16.5px;
 }
 .bl .mast nav a {
   text-decoration: none;
@@ -109,7 +129,7 @@ body {
   background: var(--ink);
   color: var(--paper);
   padding: 12px 40px;
-  font-size: 18px;
+  font-size: 17.5px;
   line-height: 1.5;
 }
 .bl .panel ul {
@@ -135,7 +155,7 @@ body {
   margin: 4px 0 6px;
 }
 .when {
-  font-size: 19px;
+  font-size: 17.5px;
   font-style: italic;
 }
 .out {
@@ -173,16 +193,35 @@ body {
   border-width: 1px 0;
   padding: 26px 0 30px;
 }
+/* Introduction and last part: 620px wide, but their left edge stays where
+   the old centred 680px column started, so it lines up with the sections. */
 .lead {
   max-width: var(--col);
-  margin: 0 auto;
+  margin: 0 0 0 max(0px, calc((100% - 680px) / 2));
 }
-.first p:first-child::first-letter {
-  font-size: 4.95em;
-  line-height: 0.74;
-  font-weight: 700;
+/* Big first letter: the introduction and the first paragraph of each part.
+   Three lines tall: top level with the top of the first line, foot on the
+   third line. .rise (part 5, a one-line opening) stands on the first line
+   and rises above it instead. */
+/* Sized from Newsreader's measured capitals (0.72 of the font size at
+   these sizes): font-size = (2 lines + the text's cap height) / 0.72.
+   margin-top lifts the letter's top level with the first line's capitals;
+   the negative margin-bottom lets the fourth line run full width. */
+.dropcap::first-letter {
   float: left;
-  padding: 0.07em 0.07em 0 0;
+  font-family: var(--serif);
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-size: 5.22em;
+  line-height: 1;
+  margin: 0.0557em 0.08em -0.19em 0;
+}
+.dropcap.rise {
+  padding-top: 2px;
+}
+.dropcap.rise::first-letter {
+  float: none;
+  margin: 0 0.02em 0 0;
 }
 .last {
   padding-top: 44px;
@@ -203,7 +242,7 @@ body {
 }
 .bl h2 span {
   display: block;
-  font-size: 20px;
+  font-size: 18.5px;
   line-height: 1.4;
   font-weight: 400;
   font-style: italic;
@@ -287,7 +326,7 @@ body {
   text-wrap: balance;
 }
 .bl blockquote footer {
-  font-size: 18px;
+  font-size: 16.5px;
   font-style: normal;
   margin-top: 14px;
 }
@@ -406,7 +445,7 @@ body {
   display: flex;
   align-items: center;
   gap: 10px;
-  font-size: 19px;
+  font-size: 17.5px;
   line-height: 1.6;
 }
 .where svg {
@@ -424,7 +463,7 @@ body {
 }
 .trait h5 {
   margin: 0;
-  font-size: 21px;
+  font-size: 19px;
   line-height: 1.2;
   font-weight: 400;
 }
@@ -433,7 +472,7 @@ body {
 }
 .bl .trait p {
   padding: 2px 0 14px 24px;
-  font-size: 18px;
+  font-size: 17.5px;
   line-height: 1.55;
 }
 .trait summary {
@@ -518,8 +557,8 @@ body {
 }
 @media (max-width: 760px) {
   .bl {
-    font-size: 18px;
-    line-height: 1.55;
+    font-size: 18.5px;
+    line-height: 1.5;
   }
   .folio {
     font-size: 14.5px;
@@ -533,7 +572,7 @@ body {
   }
   .panel {
     padding: 4px 20px;
-    font-size: 17px;
+    font-size: 17.5px;
   }
   .bl .panel ul,
   .bl .grid {
@@ -582,8 +621,12 @@ body {
   .bl .bit .name {
     font-size: 40px;
   }
-  .where {
-    font-size: 17.5px;
+  .dropcap::first-letter {
+    font-size: 5.1em;
+    margin-top: 0.058em;
+  }
+  .dropcap.rise::first-letter {
+    margin-top: 0;
   }
 }
 
@@ -618,7 +661,7 @@ body {
   padding: 8px 12px 9px;
   background: var(--ink);
   color: var(--paper);
-  font-size: 15px;
+  font-size: 14px;
   line-height: 1.4;
   opacity: 0;
   transition: opacity 0.2s;
